@@ -34,7 +34,7 @@
 
 - **GovNotify**: a Django portal for government job notifications, with an eligibility checker, a document locker and a result checker
 - **Online Exam Monitoring & Integrity Analytics Platform**: a Flask app built with a team (I contributed the auth module and milestone features)
-- **[Indian Government Interactive Hierarchy](https://rovix.me)**: an interactive web explainer
+- **Indian Government Interactive Hierarchy**: an interactive web explainer
 - Contributed a Modo Push-T environment PR to **[huggingface/lerobot](https://github.com/huggingface/lerobot)**
 
 ### 🛠️ Tech I use
